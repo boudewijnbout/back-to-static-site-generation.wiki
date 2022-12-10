@@ -18,5 +18,5 @@ Op deze wiki pagina zie je het verschil in netwerk gebruik tussen server-side re
 ### Results
 
 > **Response time**: 5.10 seconds <br>
-> **Kilobytes*: 192 kb
+> **Kilobytes**: 192 kb
 
